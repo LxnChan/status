@@ -12,8 +12,8 @@
     "uptimeYear": "100.00%",
     "time": 1571,
     "timeDay": 1494,
-    "timeWeek": 1541,
-    "timeMonth": 1479,
+    "timeWeek": 1532,
+    "timeMonth": 1485,
     "timeYear": 1528,
     "dailyMinutesDown": {}
   },
@@ -22,16 +22,16 @@
     "url": "https://comment.lxnchan.cn",
     "icon": "https://icons.duckduckgo.com/ip3/comment.lxnchan.cn.ico",
     "slug": "comment-service",
-    "status": "up",
+    "status": "down",
     "uptime": "99.30%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.30%",
     "time": 1159,
     "timeDay": 918,
-    "timeWeek": 1072,
-    "timeMonth": 967,
+    "timeWeek": 1076,
+    "timeMonth": 979,
     "timeYear": 1143,
     "dailyMinutesDown": {
       "2025-12-24": 23,
@@ -72,7 +72,8 @@
       "2026-08-26": 103,
       "2026-09-23": 292,
       "2026-09-26": 151,
-      "2026-11-13": 360
+      "2026-11-13": 360,
+      "2026-12-20": 0
     }
   },
   {
@@ -88,9 +89,9 @@
     "uptimeYear": "99.50%",
     "time": 1352,
     "timeDay": 2223,
-    "timeWeek": 2373,
-    "timeMonth": 2238,
-    "timeYear": 1388,
+    "timeWeek": 2356,
+    "timeMonth": 2250,
+    "timeYear": 1389,
     "dailyMinutesDown": {
       "2025-12-24": 23,
       "2025-12-27": 23,
@@ -141,8 +142,8 @@
     "uptimeYear": "99.98%",
     "time": 217,
     "timeDay": 267,
-    "timeWeek": 162,
-    "timeMonth": 141,
+    "timeWeek": 176,
+    "timeMonth": 143,
     "timeYear": 186,
     "dailyMinutesDown": {
       "2026-01-26": 26,
@@ -162,7 +163,7 @@
     "uptimeYear": "100.00%",
     "time": 9,
     "timeDay": 7,
-    "timeWeek": 7,
+    "timeWeek": 8,
     "timeMonth": 7,
     "timeYear": 7,
     "dailyMinutesDown": {}
@@ -180,8 +181,8 @@
     "uptimeYear": "100.00%",
     "time": 475,
     "timeDay": 229,
-    "timeWeek": 416,
-    "timeMonth": 416,
+    "timeWeek": 422,
+    "timeMonth": 412,
     "timeYear": 497,
     "dailyMinutesDown": {}
   },
@@ -198,8 +199,8 @@
     "uptimeYear": "99.99%",
     "time": 2448,
     "timeDay": 1900,
-    "timeWeek": 2435,
-    "timeMonth": 2390,
+    "timeWeek": 2428,
+    "timeMonth": 2400,
     "timeYear": 2451,
     "dailyMinutesDown": {
       "2026-02-24": 77
@@ -218,8 +219,8 @@
     "uptimeYear": "100.00%",
     "time": 1367,
     "timeDay": 1243,
-    "timeWeek": 1565,
-    "timeMonth": 1606,
+    "timeWeek": 1555,
+    "timeMonth": 1607,
     "timeYear": 1354,
     "dailyMinutesDown": {}
   }
