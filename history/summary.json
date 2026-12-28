@@ -13,7 +13,7 @@
     "time": 1565,
     "timeDay": 1632,
     "timeWeek": 1303,
-    "timeMonth": 1443,
+    "timeMonth": 1445,
     "timeYear": 1518,
     "dailyMinutesDown": {}
   },
@@ -31,7 +31,7 @@
     "time": 1151,
     "timeDay": 1233,
     "timeWeek": 962,
-    "timeMonth": 994,
+    "timeMonth": 991,
     "timeYear": 1138,
     "dailyMinutesDown": {
       "2026-01-01": 27,
@@ -90,7 +90,7 @@
     "time": 1372,
     "timeDay": 5665,
     "timeWeek": 2383,
-    "timeMonth": 2338,
+    "timeMonth": 2329,
     "timeYear": 1413,
     "dailyMinutesDown": {
       "2026-01-01": 26,
@@ -180,7 +180,7 @@
     "time": 475,
     "timeDay": 289,
     "timeWeek": 421,
-    "timeMonth": 445,
+    "timeMonth": 447,
     "timeYear": 499,
     "dailyMinutesDown": {}
   },
@@ -198,7 +198,7 @@
     "time": 2448,
     "timeDay": 1836,
     "timeWeek": 2062,
-    "timeMonth": 2455,
+    "timeMonth": 2464,
     "timeYear": 2446,
     "dailyMinutesDown": {
       "2026-02-24": 77
@@ -218,7 +218,7 @@
     "time": 1372,
     "timeDay": 1689,
     "timeWeek": 1604,
-    "timeMonth": 1606,
+    "timeMonth": 1608,
     "timeYear": 1357,
     "dailyMinutesDown": {}
   }
