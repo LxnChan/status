@@ -13,7 +13,7 @@
     "time": 1564,
     "timeDay": 1463,
     "timeWeek": 1388,
-    "timeMonth": 1452,
+    "timeMonth": 1450,
     "timeYear": 1516,
     "dailyMinutesDown": {}
   },
@@ -22,17 +22,17 @@
     "url": "https://comment.lxnchan.cn",
     "icon": "https://icons.duckduckgo.com/ip3/comment.lxnchan.cn.ico",
     "slug": "comment-service",
-    "status": "down",
-    "uptime": "99.24%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "96.26%",
-    "uptimeMonth": "98.73%",
-    "uptimeYear": "99.20%",
-    "time": 1151,
-    "timeDay": 773,
-    "timeWeek": 940,
-    "timeMonth": 967,
-    "timeYear": 1136,
+    "status": "up",
+    "uptime": "99.15%",
+    "uptimeDay": "55.65%",
+    "uptimeWeek": "89.93%",
+    "uptimeMonth": "97.27%",
+    "uptimeYear": "99.08%",
+    "time": 1150,
+    "timeDay": 848,
+    "timeWeek": 938,
+    "timeMonth": 975,
+    "timeYear": 1135,
     "dailyMinutesDown": {
       "2026-01-01": 27,
       "2026-01-02": 16,
@@ -74,7 +74,8 @@
       "2026-12-20": 181,
       "2026-12-26": 350,
       "2026-12-28": 27,
-      "2026-12-30": 0
+      "2026-12-31": 100,
+      "2026-12-30": 539
     }
   },
   {
@@ -91,7 +92,7 @@
     "time": 1374,
     "timeDay": 2471,
     "timeWeek": 2201,
-    "timeMonth": 2245,
+    "timeMonth": 2288,
     "timeYear": 1417,
     "dailyMinutesDown": {
       "2026-01-01": 26,
@@ -142,7 +143,7 @@
     "time": 211,
     "timeDay": 98,
     "timeWeek": 106,
-    "timeMonth": 133,
+    "timeMonth": 131,
     "timeYear": 182,
     "dailyMinutesDown": {
       "2026-01-26": 26,
@@ -181,8 +182,8 @@
     "time": 478,
     "timeDay": 1602,
     "timeWeek": 625,
-    "timeMonth": 492,
-    "timeYear": 503,
+    "timeMonth": 486,
+    "timeYear": 504,
     "dailyMinutesDown": {}
   },
   {
@@ -199,7 +200,7 @@
     "time": 2449,
     "timeDay": 2350,
     "timeWeek": 2054,
-    "timeMonth": 2513,
+    "timeMonth": 2485,
     "timeYear": 2445,
     "dailyMinutesDown": {
       "2026-02-24": 77
@@ -219,7 +220,7 @@
     "time": 1372,
     "timeDay": 1758,
     "timeWeek": 1644,
-    "timeMonth": 1610,
+    "timeMonth": 1609,
     "timeYear": 1358,
     "dailyMinutesDown": {}
   }
